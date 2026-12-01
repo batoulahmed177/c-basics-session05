@@ -8,4 +8,12 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <EditorConfigFiles Remove="D:\backend course\c# basics\assignment4 c#\assignment4 c#\.editorconfig" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="D:\backend course\c# basics\assignment4 c#\assignment4 c#\.editorconfig" />
+  </ItemGroup>
+
 </Project>
